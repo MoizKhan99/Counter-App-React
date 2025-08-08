@@ -1,0 +1,35 @@
+.fancy-btn {
+ padding: 0.8em 1.5em; /* em units for responsive scaling */
+  font-size: clamp(8px, 2vw, 18px);
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #4b6cb7, #182848); /* Blue gradient */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  margin: 5px;
+  width: fit-content;
+  max-width: 90vw;
+}
+
+.fancy-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #182848, #4b6cb7);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+body {
+      margin: 0;
+      padding: 0;
+      background: #0f2027; 
+      background: linear-gradient(to right, #2c5364, #203a43, #0f2027); 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      color: white;
+}
